@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+*.db
+
+.vercel
+
+.vercel
+*.db-shm
+*.db-wal
+*.db
